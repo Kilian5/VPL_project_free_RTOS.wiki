@@ -10,3 +10,6 @@ Overleaf:
 
 CAE_Login
 -https://elearning.oth-regensburg.de/pluginfile.php/322301/mod_resource/content/1/Linux_CAE_Login.pdf
+
+Anleitung FreeRTOS:
+https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842141/FreeRTOS
