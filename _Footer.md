@@ -19,5 +19,8 @@ https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842141/FreeRTOS
 
 - https://github.com/Xilinx/embeddedsw/blob/master/ThirdParty/bsp/freertos10_xilinx/examples/freertos_intr_example.c
 
+CPU-CPU Kommunikation
+-https://medium.com/@caglayandokme/a-shared-bram-example-with-microblaze-and-zynq-soc-949495b5f540
+
 
 
