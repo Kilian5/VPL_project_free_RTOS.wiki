@@ -24,3 +24,9 @@ CPU-CPU Kommunikation
 
 
 
+
+
+
+
+
+FUER Nächste WOCHE: CPU-CPU Kommunikation entweder ueber IP-Core mutex&mailbox oder so https://www.freertos.org/2020/02/simple-multicore-core-to-core-communication-using-freertos-message-buffers.html
